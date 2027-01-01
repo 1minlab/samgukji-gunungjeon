@@ -318,7 +318,10 @@
       "</div>";
 
     html += '<div class="start-hero">' +
+      '<div class="hero-emblem">' +
+      '<img src="logo.png" alt="삼국지 군웅전 로고" class="game-logo" width="512" height="512">' +
       '<div class="stamp-hero" aria-hidden="true"><span>軍</span></div>' +
+      "</div>" +
       '<div class="brand">삼국지 군웅전</div>' +
       '<div class="brand-era">群雄割據 — 9인의 군주</div>' +
       '<div class="sub">한말 군웅할거 — 9인의 군주 · ' + D.CITY_ORDER.length + '개 거점 · ' + D.EDGES.length + '개 연결 도로 · 병종 상성 · 계략 · 동맹</div>' +
@@ -388,7 +391,7 @@
     if (rec.victory) {
       html += '<p class="muted" style="text-align:center;margin-top:14px;">최고 통일 기록 · ' + rec.victory.grade + "등급 · " + rec.victory.turn + "개월 · " + rec.victory.date + "</p>";
     }
-    html += '<p class="muted" style="text-align:center;margin-top:16px;font-size:11px;">삼국지 군웅전 — 역사·『삼국지연의』 인물과 지명을 사용한 독자 제작 게임입니다. 어떤 상용 게임의 그림·글·음악도 쓰지 않았고, 모든 초상화와 그래픽은 직접 그린 인라인 SVG입니다.</p>';
+    html += '<p class="muted" style="text-align:center;margin-top:16px;font-size:11px;">삼국지 군웅전 — 역사·『삼국지연의』 인물과 지명을 사용한 독자 제작 게임입니다. 어떤 상용 게임의 그림·글·음악도 쓰지 않았고, 초상화·지도·전투 그래픽은 직접 그린 인라인 SVG이며 타이틀 로고는 별도로 제작한 이미지입니다.</p>';
     html += '<p class="game-copyright" aria-label="copyright">© 2027 1minlab · <a href="https://github.com/1minlab" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/oneul1mineng/" target="_blank" rel="noopener">Instagram</a></p>';
     html += "</div>";
     setScreen(html);

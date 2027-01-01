@@ -403,7 +403,14 @@ h1,h2,h3{margin:0;font-weight:700;}
 .start-flag.sf3::after{background:#3f7b4a;}
 @keyframes flagWaveH{0%,100%{transform:skewY(0deg);}50%{transform:skewY(4deg) scaleX(.92);}}
 
-.start-hero{text-align:center;padding:14px 0 8px;}
+.start-hero{text-align:center;padding:8px 0 6px;}
+.hero-emblem{position:relative;display:inline-block;line-height:0;margin:0 0 6px;}
+.game-logo{
+  display:block;width:112px;height:112px;border-radius:23px;
+  filter:drop-shadow(0 0 12px rgba(217,178,106,.36)) drop-shadow(0 6px 12px rgba(0,0,0,.55));
+  animation:logoIn .55s cubic-bezier(.2,1.3,.4,1) both;
+}
+@keyframes logoIn{0%{opacity:0;transform:scale(.82) translateY(8px);}100%{opacity:1;transform:none;}}
 .stamp-hero{
   display:inline-grid;place-items:center;width:46px;height:46px;margin-bottom:6px;
   background:linear-gradient(160deg,#c4503c,#8c2c20);border-radius:7px;
@@ -411,6 +418,12 @@ h1,h2,h3{margin:0;font-weight:700;}
   transform:rotate(-5deg);animation:stampIn .6s cubic-bezier(.2,1.5,.4,1) both;
 }
 .stamp-hero span{font-family:var(--font-pixel);font-size:24px;color:#ffefd6;line-height:1;}
+.hero-emblem .stamp-hero{
+  position:absolute;right:-13px;bottom:-9px;width:32px;height:32px;margin:0;border-radius:6px;
+  box-shadow:inset 0 0 0 1.5px rgba(255,230,200,.38), 0 3px 8px rgba(0,0,0,.55);
+  animation:none;transform:rotate(-6deg);
+}
+.hero-emblem .stamp-hero span{font-size:17px;}
 @keyframes stampIn{0%{opacity:0;transform:scale(2.2) rotate(-14deg);}60%{opacity:1;transform:scale(.92) rotate(-5deg);}100%{opacity:1;transform:scale(1) rotate(-5deg);}}
 .start-hero .brand{
   font-family:var(--font-pixel);font-size:27px;color:var(--gold);letter-spacing:.1em;
@@ -958,6 +971,13 @@ button:focus-visible,.chip:focus-visible,.tab:focus-visible,textarea:focus-visib
   .res{padding:4px 5px;}
   .res-key{font-size:9px;}
   .res b{font-size:11px;}
+  .start-hero{padding:6px 0 4px;}
+  .game-logo{width:96px;height:96px;border-radius:20px;}
+  .hero-emblem{margin-bottom:4px;}
+  .hero-emblem .stamp-hero{width:28px;height:28px;right:-10px;bottom:-7px;}
+  .hero-emblem .stamp-hero span{font-size:15px;}
+  .start-hero .brand{font-size:25px;}
+  .start-hero .rule{margin:9px auto;}
   .lord-card{padding:8px;gap:7px;}
   .lord-card .lc-name{font-size:14px;}
   .pt-lord{width:54px;height:54px;}
