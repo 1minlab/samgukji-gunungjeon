@@ -242,7 +242,7 @@
   function setScreen(html) {
     var sc = $("screen");
     /* 게임 화면 하단 카피라이트 (시작 화면은 자체 문구 사용) */
-    if (S.game && html.indexOf('class="start"') < 0) html += '<div class="game-footer" aria-label="copyright">© 2027 1minlab</div>';
+    if (S.game && html.indexOf('class="start"') < 0) html += '<div class="game-footer" aria-label="copyright">© 2027 1minlab · <a href="https://github.com/1minlab" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/oneul1mineng/" target="_blank" rel="noopener">Instagram</a></div>';
     sc.innerHTML = html;
     if (S.anim) {
       try {
@@ -389,7 +389,7 @@
       html += '<p class="muted" style="text-align:center;margin-top:14px;">최고 통일 기록 · ' + rec.victory.grade + "등급 · " + rec.victory.turn + "개월 · " + rec.victory.date + "</p>";
     }
     html += '<p class="muted" style="text-align:center;margin-top:16px;font-size:11px;">삼국지 군웅전 — 역사·『삼국지연의』 인물과 지명을 사용한 독자 제작 게임입니다. 어떤 상용 게임의 그림·글·음악도 쓰지 않았고, 모든 초상화와 그래픽은 직접 그린 인라인 SVG입니다.</p>';
-    html += '<p class="game-copyright" aria-label="copyright">© 2027 1minlab</p>';
+    html += '<p class="game-copyright" aria-label="copyright">© 2027 1minlab · <a href="https://github.com/1minlab" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/oneul1mineng/" target="_blank" rel="noopener">Instagram</a></p>';
     html += "</div>";
     setScreen(html);
   }
